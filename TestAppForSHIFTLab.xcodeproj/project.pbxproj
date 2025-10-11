@@ -14,19 +14,11 @@
 			remoteGlobalIDString = 11E498A62E93B55500E610AB;
 			remoteInfo = TestAppForSHIFTLab;
 		};
-		11E498C82E93B55700E610AB /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 11E4989F2E93B55500E610AB /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 11E498A62E93B55500E610AB;
-			remoteInfo = TestAppForSHIFTLab;
-		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		11E498A72E93B55500E610AB /* TestAppForSHIFTLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestAppForSHIFTLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		11E498BD2E93B55700E610AB /* TestAppForSHIFTLabTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestAppForSHIFTLabTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		11E498C72E93B55700E610AB /* TestAppForSHIFTLabUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TestAppForSHIFTLabUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -70,13 +62,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		11E498C42E93B55700E610AB /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -94,7 +79,6 @@
 			children = (
 				11E498A72E93B55500E610AB /* TestAppForSHIFTLab.app */,
 				11E498BD2E93B55700E610AB /* TestAppForSHIFTLabTests.xctest */,
-				11E498C72E93B55700E610AB /* TestAppForSHIFTLabUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -147,26 +131,6 @@
 			productReference = 11E498BD2E93B55700E610AB /* TestAppForSHIFTLabTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		11E498C62E93B55700E610AB /* TestAppForSHIFTLabUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 11E498D82E93B55700E610AB /* Build configuration list for PBXNativeTarget "TestAppForSHIFTLabUITests" */;
-			buildPhases = (
-				11E498C32E93B55700E610AB /* Sources */,
-				11E498C42E93B55700E610AB /* Frameworks */,
-				11E498C52E93B55700E610AB /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				11E498C92E93B55700E610AB /* PBXTargetDependency */,
-			);
-			name = TestAppForSHIFTLabUITests;
-			packageProductDependencies = (
-			);
-			productName = TestAppForSHIFTLabUITests;
-			productReference = 11E498C72E93B55700E610AB /* TestAppForSHIFTLabUITests.xctest */;
-			productType = "com.apple.product-type.bundle.ui-testing";
-		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -181,10 +145,6 @@
 						CreatedOnToolsVersion = 16.4;
 					};
 					11E498BC2E93B55700E610AB = {
-						CreatedOnToolsVersion = 16.4;
-						TestTargetID = 11E498A62E93B55500E610AB;
-					};
-					11E498C62E93B55700E610AB = {
 						CreatedOnToolsVersion = 16.4;
 						TestTargetID = 11E498A62E93B55500E610AB;
 					};
@@ -206,7 +166,6 @@
 			targets = (
 				11E498A62E93B55500E610AB /* TestAppForSHIFTLab */,
 				11E498BC2E93B55700E610AB /* TestAppForSHIFTLabTests */,
-				11E498C62E93B55700E610AB /* TestAppForSHIFTLabUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -220,13 +179,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		11E498BB2E93B55700E610AB /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		11E498C52E93B55700E610AB /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -250,13 +202,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		11E498C32E93B55700E610AB /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -264,11 +209,6 @@
 			isa = PBXTargetDependency;
 			target = 11E498A62E93B55500E610AB /* TestAppForSHIFTLab */;
 			targetProxy = 11E498BE2E93B55700E610AB /* PBXContainerItemProxy */;
-		};
-		11E498C92E93B55700E610AB /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 11E498A62E93B55500E610AB /* TestAppForSHIFTLab */;
-			targetProxy = 11E498C82E93B55700E610AB /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -280,7 +220,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = K9FWRJH4V9;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TestAppForSHIFTLab/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -307,7 +247,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = K9FWRJH4V9;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TestAppForSHIFTLab/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -456,7 +396,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = K9FWRJH4V9;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.example.TestAppForSHIFTLabTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -475,7 +415,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = K9FWRJH4V9;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.example.TestAppForSHIFTLabTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -483,40 +423,6 @@
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TestAppForSHIFTLab.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TestAppForSHIFTLab";
-			};
-			name = Release;
-		};
-		11E498D92E93B55700E610AB /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = K9FWRJH4V9;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.TestAppForSHIFTLabUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = TestAppForSHIFTLab;
-			};
-			name = Debug;
-		};
-		11E498DA2E93B55700E610AB /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = K9FWRJH4V9;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.example.TestAppForSHIFTLabUITests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_TARGET_NAME = TestAppForSHIFTLab;
 			};
 			name = Release;
 		};
@@ -546,15 +452,6 @@
 			buildConfigurations = (
 				11E498D62E93B55700E610AB /* Debug */,
 				11E498D72E93B55700E610AB /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		11E498D82E93B55700E610AB /* Build configuration list for PBXNativeTarget "TestAppForSHIFTLabUITests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				11E498D92E93B55700E610AB /* Debug */,
-				11E498DA2E93B55700E610AB /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
