@@ -109,25 +109,32 @@ private extension RegistrationViewController {
     }
     
     func makeTextField(placeholder: String, isSecure: Bool = false, isLast: Bool = false) -> UITextField {
-        let tf = UITextField()
-        tf.placeholder = placeholder
-        tf.isSecureTextEntry = isSecure
-        tf.textAlignment = .center
-        tf.font = .systemFont(ofSize: scaledWidth(17))
-        tf.adjustsFontSizeToFitWidth = true
-        tf.minimumFontSize = scaledWidth(14)
-        tf.layer.cornerRadius = scaledWidth(16)
-        tf.backgroundColor = .secondarySystemBackground
-        tf.layer.shadowColor = UIColor.black.cgColor
-        tf.layer.shadowOpacity = 0.08
-        tf.layer.shadowOffset = CGSize(width: 0, height: 1)
-        tf.layer.shadowRadius = 3
-        tf.heightAnchor.constraint(equalToConstant: scaledHeight(50)).isActive = true
-        tf.translatesAutoresizingMaskIntoConstraints = false
-        tf.delegate = self
-        tf.addTarget(self, action: #selector(textFieldDidChange), for: .editingChanged)
-        tf.returnKeyType = isLast ? .done : .next
-        return tf
+        let textField = UITextField()
+        textField.placeholder = placeholder
+        textField.textAlignment = .center
+        textField.font = .systemFont(ofSize: scaledWidth(17))
+        textField.adjustsFontSizeToFitWidth = true
+        textField.minimumFontSize = scaledWidth(14)
+        textField.layer.cornerRadius = scaledWidth(16)
+        textField.backgroundColor = .secondarySystemBackground
+        textField.layer.shadowColor = UIColor.black.cgColor
+        textField.layer.shadowOpacity = 0.08
+        textField.layer.shadowOffset = CGSize(width: 0, height: 1)
+        textField.layer.shadowRadius = 3
+        textField.heightAnchor.constraint(equalToConstant: scaledHeight(50)).isActive = true
+        textField.translatesAutoresizingMaskIntoConstraints = false
+        textField.delegate = self
+        textField.addTarget(self, action: #selector(textFieldDidChange), for: .editingChanged)
+        textField.returnKeyType = isLast ? .done : .next
+        textField.isSecureTextEntry = isSecure
+        if isSecure {
+            textField.textContentType = .newPassword
+            textField.autocorrectionType = .no
+            textField.spellCheckingType = .no
+            textField.autocapitalizationType = .none
+            textField.passwordRules = nil
+        }
+        return textField
     }
     
     func makeToolbar() -> UIToolbar {
